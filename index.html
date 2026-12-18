@@ -109,6 +109,13 @@
             display: flex;
             flex-direction: column;
         }
+        .doc-card-featured {
+            grid-column: 1 / -1;
+            border-color: var(--docs-badge);
+            border-width: 2px;
+        }
+        .doc-card-featured h3 { font-size: 1.4rem; }
+        .doc-card-featured p { font-size: 1rem; }
         .doc-card:hover {
             border-color: var(--docs-badge);
             transform: translateY(-2px);
@@ -244,6 +251,22 @@
         <p class="section-subtitle">Projects with full ReadTheDocs documentation</p>
         <div class="docs-grid">
 
+            <div class="doc-card doc-card-featured">
+                <div class="doc-card-header">
+                    <h3><a href="https://stdpokesim.readthedocs.io">stdpokesim</a></h3>
+                    <span class="doc-badge">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM6 20V4h7v5h5v11H6z"/></svg>
+                        Docs
+                    </span>
+                </div>
+                <p>stdpopsim with a fictional catalog: population genetic simulation models for all 1025 Pok&eacute;mon, with 1952 demographic models covering nine classic scenarios, from isolation with migration to ghost introgression. Install it with <code>pip install stdpokesim</code>, or just play the small game on the front page of its documentation.</p>
+                <div class="doc-card-links">
+                    <a href="https://stdpokesim.readthedocs.io">Read the Docs and play &rarr;</a>
+                    <a href="https://pypi.org/project/stdpokesim/">PyPI</a>
+                    <a href="https://github.com/kevinkorfmann/stdpokesim">Source</a>
+                </div>
+            </div>
+
             <div class="doc-card">
                 <div class="doc-card-header">
                     <h3><a href="https://github.com/kevinkorfmann/seqtec">seqtec</a></h3>
@@ -350,46 +373,17 @@
 
             <div class="doc-card">
                 <div class="doc-card-header">
-                    <h3><a href="https://github.com/kevinkorfmann/stdferdowsim">stdferdowsim</a></h3>
+                    <h3>More fork catalogs</h3>
                     <span class="doc-badge">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM6 20V4h7v5h5v11H6z"/></svg>
                         Docs
                     </span>
                 </div>
-                <p>A fork catalog for stdpopsim providing additional population genetic simulation models and demographic histories.</p>
+                <p>Three earlier fork catalogs for stdpopsim, built the same way as stdpokesim: <a href="https://stdferdowsim.readthedocs.io">stdferdowsim</a>, <a href="https://stdgrimmsim.readthedocs.io">stdgrimmsim</a> and <a href="https://stdvoidsim.readthedocs.io">stdvoidsim</a>.</p>
                 <div class="doc-card-links">
-                    <a href="https://stdferdowsim.readthedocs.io">Read the Docs &rarr;</a>
-                    <a href="https://github.com/kevinkorfmann/stdferdowsim">Source</a>
-                </div>
-            </div>
-
-            <div class="doc-card">
-                <div class="doc-card-header">
-                    <h3><a href="https://github.com/kevinkorfmann/stdgrimmsim">stdgrimmsim</a></h3>
-                    <span class="doc-badge">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM6 20V4h7v5h5v11H6z"/></svg>
-                        Docs
-                    </span>
-                </div>
-                <p>A fork catalog for stdpopsim with alternative population genetic models and simulation configurations.</p>
-                <div class="doc-card-links">
-                    <a href="https://stdgrimmsim.readthedocs.io">Read the Docs &rarr;</a>
-                    <a href="https://github.com/kevinkorfmann/stdgrimmsim">Source</a>
-                </div>
-            </div>
-
-            <div class="doc-card">
-                <div class="doc-card-header">
-                    <h3><a href="https://github.com/kevinkorfmann/stdvoidsim">stdvoidsim</a></h3>
-                    <span class="doc-badge">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM6 20V4h7v5h5v11H6z"/></svg>
-                        Docs
-                    </span>
-                </div>
-                <p>A fork catalog for stdpopsim with standard population genetic models for additional species.</p>
-                <div class="doc-card-links">
-                    <a href="https://stdvoidsim.readthedocs.io">Read the Docs &rarr;</a>
-                    <a href="https://github.com/kevinkorfmann/stdvoidsim">Source</a>
+                    <a href="https://github.com/kevinkorfmann/stdferdowsim">stdferdowsim</a>
+                    <a href="https://github.com/kevinkorfmann/stdgrimmsim">stdgrimmsim</a>
+                    <a href="https://github.com/kevinkorfmann/stdvoidsim">stdvoidsim</a>
                 </div>
             </div>
 
