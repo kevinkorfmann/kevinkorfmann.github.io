@@ -109,13 +109,6 @@
             display: flex;
             flex-direction: column;
         }
-        .doc-card-featured {
-            grid-column: 1 / -1;
-            border-color: var(--docs-badge);
-            border-width: 2px;
-        }
-        .doc-card-featured h3 { font-size: 1.4rem; }
-        .doc-card-featured p { font-size: 1rem; }
         .doc-card:hover {
             border-color: var(--docs-badge);
             transform: translateY(-2px);
@@ -251,7 +244,7 @@
         <p class="section-subtitle">Projects with full ReadTheDocs documentation</p>
         <div class="docs-grid">
 
-            <div class="doc-card doc-card-featured">
+            <div class="doc-card">
                 <div class="doc-card-header">
                     <h3><a href="https://stdpokesim.readthedocs.io">stdpokesim</a></h3>
                     <span class="doc-badge">
@@ -259,9 +252,9 @@
                         Docs
                     </span>
                 </div>
-                <p>stdpopsim with a fictional catalog: population genetic simulation models for all 1025 Pok&eacute;mon, with 1952 demographic models covering nine classic scenarios, from isolation with migration to ghost introgression. Install it with <code>pip install stdpokesim</code>, or just play the small game on the front page of its documentation.</p>
+                <p>stdpopsim with a fictional catalog: population genetic simulation models for all 1025 Pok&eacute;mon, with a small game on the front page of its documentation.</p>
                 <div class="doc-card-links">
-                    <a href="https://stdpokesim.readthedocs.io">Read the Docs and play &rarr;</a>
+                    <a href="https://stdpokesim.readthedocs.io">Read the Docs &rarr;</a>
                     <a href="https://pypi.org/project/stdpokesim/">PyPI</a>
                     <a href="https://github.com/kevinkorfmann/stdpokesim">Source</a>
                 </div>
